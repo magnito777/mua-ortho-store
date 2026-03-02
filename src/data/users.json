@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Admin User",
+      "email": "admin@muaortho.com",
+      "role": "admin",
+      "avatar": "/asserts/images/logo.png"
+    },
+    {
+      "id": "user-1",
+      "name": "Jane Doe",
+      "email": "jane@example.com",
+      "role": "customer",
+      "avatar": ""
+    }
+  ]
+}

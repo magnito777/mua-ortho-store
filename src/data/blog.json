@@ -1,0 +1,24 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Choosing the Right Knee Brace for Recovery",
+      "excerpt": "Learn how to select the perfect knee brace based on your injury type and activity level.",
+      "content": "Full content about knee braces...",
+      "author": "Dr. Sarah Mwale",
+      "date": "2024-03-01",
+      "category": "Education",
+      "image": "/asserts/brace1.png"
+    },
+    {
+      "id": "2",
+      "title": "Understanding Cervical Spondylosis",
+      "excerpt": "A deep dive into neck pain and how collars can aid in the healing process.",
+      "content": "Full content about cervical spondylosis...",
+      "author": "Dr. John Phiri",
+      "date": "2024-02-15",
+      "category": "Health Tips",
+      "image": "/asserts/images/soft-neckcollar.png"
+    }
+  ]
+}

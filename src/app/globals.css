@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d9488; /* Teal-600 */
+  --color-primary-dark: #0f766e; /* Teal-700 */
+  --color-primary-light: #2dd4bf; /* Teal-400 */
+  
+  --color-secondary: #0f172a; /* Slate-900 */
+  --color-accent: #f59e0b; /* Amber-500 */
+  
+  --color-medical-bg: #f8fafc; /* Slate-50 */
+  --color-medical-card: #ffffff;
+  --color-medical-border: #e2e8f0; /* Slate-200 */
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+:root {
+  --background: var(--color-medical-bg);
+  --foreground: var(--color-secondary);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.medical-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.transition-premium {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
